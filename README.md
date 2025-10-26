@@ -22,7 +22,7 @@ Add this to your `Cargo.toml`:
 [dependencies]
 rsweb-ws = "0.1"
 tokio = { version = "1", features = ["full"] }
-warp = { version = "0.3", features = ["websocket"] }
+warp = { version = "0.4", features = ["server", "websocket"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 async-trait = "0.1"
